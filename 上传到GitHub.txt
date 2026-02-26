@@ -1,0 +1,30 @@
+已为你准备好上传到 https://github.com/WYHJWM/Study_AI 的配置和脚本。
+
+【方式一】运行脚本（推荐）
+1. 打开 Git Bash 或 已安装 Git 的 PowerShell（在开始菜单搜索）
+2. 执行：
+   cd c:/PycharmProject/AKulaku/study
+   ./upload_to_github.ps1
+
+   若 PowerShell 报“无法加载脚本”，先执行：
+   Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
+   然后再运行 ./upload_to_github.ps1
+
+【方式二】手动命令（复制到 Git Bash 执行）
+cd c:/PycharmProject/AKulaku/study
+git init
+git remote add origin https://github.com/WYHJWM/Study_AI.git
+git add .
+git commit -m "Upload study: function call demos, docs, scripts"
+git branch -M main
+git push -u origin main
+
+首次推送如提示登录，按提示在浏览器完成 GitHub 登录/授权即可。
+
+本次会提交的文件包括：
+- .gitignore
+- 01_basic_function_call.py, 02_advanced_function_call.py, 03_function_call_practice.py
+- complete_function_calling_demo.py, llm_function_call_demo.py
+- README_function_call.md, llm_function_call_model_layer.md
+- 安装Claude_Code.md, 克隆并用Cursor打开.md
+- connect_git.ps1, run_all.ps1, upload_to_github.ps1
